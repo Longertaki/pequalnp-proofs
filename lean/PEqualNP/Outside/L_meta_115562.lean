@@ -1,7 +1,7 @@
 import Mathlib
 import PEqualNP.Defs
 
-/- A witness for this HasCircuitSize statement. -/
+/- A witness for this statement: the six-input comparison of the low three bits against the high three. -/
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 4000000 in
